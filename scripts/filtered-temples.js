@@ -5,9 +5,9 @@ document.getElementById("lastModified").textContent = document.lastModified;
 const hamButton= document.querySelector('#button')
 const navigation = document.querySelector('nav ul')
 
-button.addEventListener('click', () => {
+hamButton.addEventListener('click', () => {
     navigation.classList. toggle('show');
-    button.classList.toggle('show');
+    hamButton.classList.toggle('show');
 }
 
 
@@ -94,7 +94,7 @@ const temples = [
   templeName: "Atlanta Georgia",
   location: "Sandy Springs, Georgia",
   dedicated: "1983, June, 1",
-  area:"345000",
+  area: 345000,
   imageUrl:"https://www.churchofjesuschrist.org/imgs/2f38e41532b2b5529266317c51193b68fdcf81d5/full/1200%2C/0/default"
 }
 
@@ -113,11 +113,11 @@ function createTempleCard(){
         let img = document.createElement("img")
 
         name.textContent = temple.templeName;
-        location.innerHTML = '<span class="label">Location:</span> ${temple.location}';
-        dedication.innerHTML =' <span class="label">Dedicated:</span> ${temple.dedicated}';
-        area.innerHTML = '<span class= "label">Size:</span> ${temple.area} sq ft';
+        location.innerHTML = `<span class="label">Location:</span> ${temple.location}`;
+        dedication.innerHTML =`<span class="label">Dedicated:</span> ${temple.dedicated}`;
+        area.innerHTML = `<span class= "label">Size:</span> ${temple.area} sq ft`;
         img.setAttribute("src" , temple.imageUrl);
-        img.setAttribute("alt", '${temple.templeName} Temple');
+        img.setAttribute("alt", `${temple.templeName} Temple`);
         img.setAttribute("loading", "lazy");
 
         card.appendChild(name);
