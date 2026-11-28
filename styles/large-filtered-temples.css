@@ -1,9 +1,17 @@
 @media screen and (min-width:600px) {
-    main{
-        grid-template-columns: 1fr 1fr 1fr;
+
+    .res-grid{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 2rem;
+        
+    }
+    .res-grid section{
+        text-align: center;
     }
     main h1{
         grid-column: 1/-1;
+        text-align: center;
     }
 
     header p{
