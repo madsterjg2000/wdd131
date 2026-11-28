@@ -73,30 +73,34 @@ const temples = [
   // Add more temple objects here...
 
 {
-  templeName: "",
-  location: "",
-  dedicated: "",
-  area: ,
-  imageUrl:
+  templeName: "Logan Utah",
+  location: "Logan, Utah",
+  dedicated: "1884, May, 17",
+  area: 119619,
+  imageUrl:"https://www.churchofjesuschrist.org/imgs/54ac3388abacb11ef04678697a2fc2b6aa0ac4f5/full/1200%2C/0/default"
 },
 
 
 {
-  templeName: "",
-  location: "",
-  dedicated: "",
-  area: ,
-  imageUrl:
+  templeName: "London England",
+  location: "Newchapel, Surrey, England",
+  dedicated: "1958, September, 7",
+  area: 42652,
+  imageUrl:"https://www.churchofjesuschrist.org/imgs/914ec5701c2435b4cfa50668de85df2aebf68f26/full/1200%2C/0/default"
 },
 
 
 {
-  templeName: "",
-  location: "",
-  dedicated: "",
-  area: ,
-  imageUrl:
+  templeName: "Atlanta Georgia",
+  location: "Sandy Springs, Georgia",
+  dedicated: "1983, June, 1",
+  area:"345000",
+  imageUrl:"https://www.churchofjesuschrist.org/imgs/2f38e41532b2b5529266317c51193b68fdcf81d5/full/1200%2C/0/default"
 }
+
 
 ];
 
+createTempleCard();
+
+function createTempleCard(element)
