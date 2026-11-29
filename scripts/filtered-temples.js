@@ -102,12 +102,35 @@ const temples = [
 ];
 
 createTempleCard(temples);
+
 const homeLink = document.querySelector("#home");
 const oldLink = document.querySelector("#old");
 const newLink = document.querySelector("#new");
 const largeLink = document.querySelector("#large");
 const smallLink = document.querySelector("#small");
 
+homeLink.addEventListener("click", ()=>{
+    createTempleCard(temples);
+});
+
+oldLink.addEventListener("click", ()=>{
+    createTempleCard(temples.filter(temple => parseInt(temple.dedicated.split(",") [0]) < 1900));
+});
+
+
+newLink.addEventListener("click", ()=>{
+    createTempleCard(temples.filter(temple => parseInt(temple.dedicated.split(",") [0]) < 2000));
+});
+
+
+largeLink.addEventListener("click", ()=>{
+    createTempleCard(temples);
+});
+
+
+smallLink.addEventListener("click", ()=>{
+    createTempleCard(temples);
+});
 
 function createTempleCard(fillteredTemples){
     temples.forEach(temple =>{
