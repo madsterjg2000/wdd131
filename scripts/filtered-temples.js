@@ -94,7 +94,7 @@ const temples = [
   templeName: "Atlanta Georgia",
   location: "Sandy Springs, Georgia",
   dedicated: "1983, June, 1",
-  area: 345000,
+  area: 34500,
   imageUrl:"https://www.churchofjesuschrist.org/imgs/2f38e41532b2b5529266317c51193b68fdcf81d5/full/1200%2C/0/default"
 }
 
@@ -119,21 +119,22 @@ oldLink.addEventListener("click", ()=>{
 
 
 newLink.addEventListener("click", ()=>{
-    createTempleCard(temples.filter(temple => parseInt(temple.dedicated.split(",") [0]) < 2000));
+    createTempleCard(temples.filter(temple => parseInt(temple.dedicated.split(",") [0]) > 2000));
 });
 
 
 largeLink.addEventListener("click", ()=>{
-    createTempleCard(temples);
+    createTempleCard(temples.filter(temple => temple.area > 90000));
 });
 
 
 smallLink.addEventListener("click", ()=>{
-    createTempleCard(temples);
+    createTempleCard(temples.filter(temple => temple.area < 10000));
 });
 
 function createTempleCard(fillteredTemples){
-    temples.forEach(temple =>{
+    document.querySelector(".res-grid").innerHTML = "";
+    fillteredTemples.forEach(temple =>{
         let card = document.createElement("section");
         let name = document.createElement("h3");
         let location = document.createElement("p")
