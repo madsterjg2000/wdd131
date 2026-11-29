@@ -101,7 +101,7 @@ const temples = [
 
 ];
 
-createTempleCard();
+createTempleCard(temples);
 
 
 
