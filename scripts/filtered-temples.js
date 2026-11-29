@@ -103,7 +103,9 @@ const temples = [
 
 createTempleCard();
 
-function createTempleCard(){
+
+
+function createTempleCard(fillteredTemples){
     temples.forEach(temple =>{
         let card = document.createElement("section");
         let name = document.createElement("h3");
