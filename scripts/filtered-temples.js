@@ -102,7 +102,11 @@ const temples = [
 ];
 
 createTempleCard(temples);
-
+const homeLink = document.querySelector("#home");
+const oldLink = document.querySelector("#old");
+const newLink = document.querySelector("#new");
+const largeLink = document.querySelector("#large");
+const smallLink = document.querySelector("#small");
 
 
 function createTempleCard(fillteredTemples){
