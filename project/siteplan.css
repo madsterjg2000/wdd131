@@ -2,6 +2,7 @@ body{
     padding: 0;
     margin: 0;
     background-color: rgb(229, 242, 255);
+    text-align: center;
 }
 
 header{ 
@@ -19,6 +20,12 @@ p {
   font-style: normal;
 }
 
+ul{
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
+
 h1 {
     font-family: "Barriecito", system-ui;
     font-weight: 400;
@@ -31,7 +38,12 @@ h2{
     font-style: normal;
 
 }
-
+figcaption{    
+    font-family: "Barriecito", system-ui;
+    font-weight: 800;
+    font-style: normal;
+    font-size:  larger;
+}
 .wire-pic{
     display: flex;
     justify-content: center;
