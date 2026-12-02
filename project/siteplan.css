@@ -32,6 +32,16 @@ h2{
 
 }
 
+.wire-pic{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    flex: 1;
+    
+}
+
+
+
 footer {
     background-color: #4a3cb4;
     color: white;
