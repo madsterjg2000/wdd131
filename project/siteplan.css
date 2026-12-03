@@ -21,9 +21,11 @@ p {
 }
 
 ul{
-    list-style-position: inside;
-    padding-left: 0;
-    text-align: center;
+    display: inline-block;
+    padding-left: 20px;
+    text-align: left;
+
+    
 }
 
 h1 {
