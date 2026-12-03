@@ -76,6 +76,14 @@ h2{
     
     
 }
+.box5{
+    width: 150px;
+    height: 170px;
+    background-color: rgb(247, 159, 182);
+    border: 10px solid black;
+    
+    
+}
 
 figcaption{    
     font-family: "Barriecito", system-ui;
