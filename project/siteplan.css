@@ -46,7 +46,7 @@ h2{
 .color{
     display: flex;
     flex-wrap: wrap;
-    gap: 140px;
+    gap: 130px;
     justify-content: center;
     font-family: "Encode Sans Expanded", sans-serif;
     font-weight: 100;
