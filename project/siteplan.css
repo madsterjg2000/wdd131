@@ -25,7 +25,9 @@ ul{
     display: inline-block;
     padding-left: 20px;
     text-align: left;
-
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-weight: 100;
+    font-style: normal;
     
 }
 
