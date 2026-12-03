@@ -40,6 +40,43 @@ h2{
     font-style: normal;
 
 }
+.color{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 140px;
+    justify-content: center;
+}
+
+.box1{
+    width: 150px;
+    height: 170px;
+    background-color: #4a3cb4;
+    border: 10px solid black;
+    
+}
+.box2{
+    width: 150px;
+    height: 170px;
+    background-color: #81b7fe;
+    border: 10px solid black;
+    
+}
+.box3{
+    width: 150px;
+    height: 170px;
+    background-color: #fcd772;
+    border: 10px solid black;
+    
+}
+.box4{
+    width: 150px;
+    height: 170px;
+    background-color: rgb(229, 242, 255);
+    border: 10px solid black;
+    
+    
+}
+
 figcaption{    
     font-family: "Barriecito", system-ui;
     font-weight: 800;
