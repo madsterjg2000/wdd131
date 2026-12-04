@@ -1,0 +1,24 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(229, 242, 255);
+    text-align: center;
+    font-size: 18px;
+}
+
+header {
+    flex-wrap: wrap;
+    background-color: salmon ;
+    color: white;
+    padding: 1rem;
+    border: 30px solid darkblue;
+    text-align: center;
+    
+}
+footer {
+
+    background-color: salmon;
+    color: white;
+    padding: 6px;
+    text-align: center;
+}
