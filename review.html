@@ -35,7 +35,7 @@
                         </select>
                 </label>
 
-                <label>Overall Review</label>
+                <label class="stars">Overall Review:</label>
                 <div class="stars">
                 <input type="radio" id="fivestar" name="stars" value="5" required><label for="fivestar"></label>
                 <input type="radio" id="fourstar" name="stars" value="4"required><label for="fourstar"></label>
@@ -43,16 +43,21 @@
                 <input type="radio" id="twostar" name="stars" value="2" required><label for="twostar" ></label>
                 <input type="radio" id="onestar" name="stars" value="1" required><label for="onestar"></label>
                 </div>
+
             </fieldset>
 
             <fieldset>
-                <label><input type="date" name="completedate"> </label>
+                
+                <label>date:<input type="date" name="completedate"> </label>
                 <div class="features">
                 <input type="checkbox" id="five" name="Design" value="star" required>Design <label for="onestar"></label>
                 <input type="checkbox" id="two" name="durabillty" value="star"required>Durabillty<label for="twostar"></label>
                 <input type="checkbox" id="three" name="ease of" value="star" required>Ease of use<label for="threestar"></label>
                 <input type="checkbox" id="four" name="performance" value="star" required>Performance<label for="fourstar" ></label>
                 </div>
+                
+                <label for="review">Written Review:</label>
+                <textarea id="review" name="review" rows="5" cols="40" placeholder="Write a review"></textarea>
 
             </fieldset>
 
