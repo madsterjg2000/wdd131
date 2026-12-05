@@ -25,9 +25,9 @@
                 <legend>Applicant information</legend>
 
 
-                <label>Product name</label>
-                <select name="product" required>
-                        <option value="">Please select</option>
+                <label >Product name</label>
+                <select id="product" name="product" required>
+                        <option value="" disabled selected>Please select</option>
                         <option value="flux">flux capcitor</option>
                         <option value="power">power Laces</option>
                         <option value="time">Time circuits</option>
@@ -49,10 +49,17 @@
                 
                 <label>date:<input type="date" name="completedate"> </label>
                 <div class="features">
-                <input type="checkbox" id="five" name="Design" value="star" required>Design <label for="onestar"></label>
-                <input type="checkbox" id="two" name="durabillty" value="star" required>Durabillty<label for="twostar"></label>
-                <input type="checkbox" id="three" name="ease of" value="star" required>Ease of use<label for="threestar"></label>
-                <input type="checkbox" id="four" name="performance" value="star" required>Performance<label for="fourstar" ></label>
+                <input type="checkbox" id="five" name="Design" value="star"> 
+                <label for="five">Design</label>
+
+                <input type="checkbox" id="four" name="durabillty" value="star" >
+                <label for="four">Durability</label>
+
+                <input type="checkbox" id="three" name="ease of" value="star">
+                <label for="three">Ease of use</label>
+
+                <input type="checkbox" id="two" name="performance" value="star" >
+                <label for="two" >performance</label>
                 </div>
 
                 <label for="review">Written Review:</label>
