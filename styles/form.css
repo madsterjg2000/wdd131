@@ -85,13 +85,14 @@ select{
 .features label{
     display: inline-block;
     margin-bottom: 1rem;
+    width: 85%;
 }
 
 .features input [type="checkbox"]{
     margin-right: 1rem;
     width: 2rem;
     height: 2rem;
-    cursor: pointer;
+    vertical-align: middle;
 }
 
 .featurestitle{
@@ -166,4 +167,18 @@ footer {
     color: white;
     padding: 6px;
     text-align: center;
+}
+
+@media screen and (min-width:800px) {
+    main {
+        max-width: 600px;
+        position: relative;
+    }
+
+    fieldset{
+        padding: 2rem;
+    }
+
+
+
 }
