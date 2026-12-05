@@ -14,6 +14,13 @@ body{
 
 }
 
+main{
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: left;
+}
+
 header {
     flex-wrap: wrap;
     background-color: salmon ;
@@ -23,12 +30,68 @@ header {
     
 }
 
+
+
 fieldset{
     margin: 2rem 0;
     border: 1px solid cornflowerblue;
     border-radius: 6px;
-    padding: 4rem 2%;
+    padding: 2rem 2%;
 }
+
+
+select{
+    display: block;
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0.7 2rem 1rem 1rem;
+    border: 1px solid black;
+    border-radius: 3px;
+
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.date input{
+        display: block;
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0.7 2rem 1rem 1rem;
+    border: 1px solid black;
+    border-radius: 3px;
+
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+
+
+.features{
+    border: #ccc;
+}
+
+
+textarea{
+        display: block;
+    width: 100%;
+    height: 300px;
+    box-sizing: border-box;
+    padding: 0.7 2rem 1rem 1rem;
+    border: 1px solid black;
+    border-radius: 3px;
+
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
 
 input[type="radio"] {
     display: none;
@@ -66,6 +129,10 @@ input[type="radio"] {
 .stars input:checked ~ label {
     color: cornflowerblue;
 }
+
+
+
+
 
 footer {
 
