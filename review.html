@@ -22,16 +22,19 @@
         <form method="get" action="review.html">
             
             <fieldset>
-                <label>Product name</label>
-                    <select name="product" required>
-                        <option value="">Please select</option>
-                    <object value="">flux capcitor</object>
-                    <object value="">power Laces</object>
-                    <object value="">Time circuits</object>
-                    <object value="">Low votage reactor</object>
-                    </select>
-
                 <legend>Applicant information</legend>
+
+
+                <label>Product name</label>
+                        <select name="product" required>
+                            <option value="">Please select</option>
+                        <object value="flux">flux capcitor</object>
+                        <object value="power">power Laces</object>
+                        <object value="time">Time circuits</object>
+                        <object value="low">Low votage reactor</object>
+                        </select>
+                </label>
+
                 <label>Overall Review</label>
                 <div class="star">
                 <input type="radio" id="five" name="onestar" value="star" required>one star <label for="onestar"></label>
@@ -40,13 +43,25 @@
                 <input type="radio" id="four" name="fourstar" value="star" required>four<label for="fourstar" ></label>
                 <input type="radio" id="five" name="fivestar" value="star" required>five<label for="fivestar"></label>
                 </div>
+            </fieldset>
 
+            <fieldset>
                 <label><input type="date" name="completedate"> </label>
+                <div class="features">
+                <input type="checkbox" id="five" name="Design" value="star" required>Design <label for="onestar"></label>
+                <input type="checkbox" id="two" name="durabillty" value="star"required>Durabillty<label for="twostar"></label>
+                <input type="checkbox" id="three" name="ease of" value="star" required>Ease of use<label for="threestar"></label>
+                <input type="checkbox" id="four" name="performance" value="star" required>Performance<label for="fourstar" ></label>
+                </div>
 
-                <label> Your Name* <input type="text" name="username"></label>
             </fieldset>
 
 
+
+            <fieldset>
+                <label> Your Name* <input type="text" name="username"></label>
+                <input type="submit" value="Enter Review">
+            </fieldset>
 
 
         </form>
