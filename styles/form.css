@@ -14,6 +14,46 @@ header {
     text-align: center;
     
 }
+
+
+
+input[type="radio"] {
+    display: none;
+    position: relative;
+    caret-color: rgba(0, 0, 0, 0);
+
+}
+.stars{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.stars > label{
+    color: #ccc;
+    width: 30px;
+    height: 30px;
+    font-size: 2rem;
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    caret-color: rgba(0, 0, 0, 0);
+
+}
+
+
+.stars > label:hover, 
+
+.stars > label::before {
+    content: "\2605";
+}
+.stars > label:hover, .stars > label:hover ~ label{
+    color: orange;
+}
+.stars input:checked ~ label {
+    color: cornflowerblue;
+}
+
 footer {
 
     background-color: salmon;
