@@ -158,7 +158,21 @@ input[type="radio"] {
 }
 
 
+.box3 input[type="submit"]{
+    margin-top: 2rem;
+    border: none;
+    background-image: linear-gradient(#fc7e7e,rgb(243, 180, 168) );
+    border-radius: 6px;
+    padding: 0.8rem;
+    width: 96%;
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+     font-size: 1.3rem;
+    color: wi;
 
+
+}
 
 
 footer {
