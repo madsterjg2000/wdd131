@@ -19,24 +19,28 @@
 
 
     <main>
-        
-        <fieldset>
-            <legend>Applicant information</legend>
-
-            <div>Overall Rateing</div>
-            <label><input type="radio" name="rateing" value="onestar">one star</label>
-            <label><input type="radio" name="rateing" value="twostar">two</label>
-            <label><input type="radio" name="rateing" value="threestar">three</label>
-            <label><input type="radio" name="rateing" value="fourstar">four</label>
-            <label><input type="radio" name="rateing" value="fivestar">five</label>
-
-
-
-            <label> Your Name* <input type="text" name="username"></label>
-        </fieldset>
+        <form method="get" action="review.html">
+            
+            <fieldset>
+                <legend>Applicant information</legend>
+                <label>Overall Review</label>
+                <div class="star">
+                <input type="radio" id="five" name="onestar" value="star" required>one star <label for="onestar"></label>
+                <input type="radio" id="two" name="twostar" value="star"required>two<label for="twostar"></label>
+                <input type="radio" id="three" name="threestar" value="star" required>three<label for="threestar"></label>
+                <input type="radio" id="four" name="fourstar" value="star" required>four<label for="fourstar" ></label>
+                <input type="radio" id="five" name="fivestar" value="star" required>five<label for="fivestar"></label>
+                </div>
 
 
 
+                <label> Your Name* <input type="text" name="username"></label>
+            </fieldset>
+
+
+
+
+        </form>
 
 
 
