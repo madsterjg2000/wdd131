@@ -76,6 +76,30 @@ select{
 
 .features{
     border: #ccc;
+    grid-template-columns: auto 1fr;
+    display: grid;
+    align-items: center;
+
+}
+
+.features label{
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.features input [type="checkbox"]{
+    margin-right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+}
+
+.featurestitle{
+    margin-top: 1rem;
+    margin-bottom: 0rem;
+    font-size: 1.7rem;
+    grid-column: 1 / -1;
+    
 }
 
 
@@ -94,7 +118,6 @@ textarea{
 
 }
 
-
 input[type="radio"] {
     display: none;
     position: relative;
@@ -105,12 +128,13 @@ input[type="radio"] {
     display: flex;
     flex-direction: row-reverse;
     justify-content: flex-end;
+    margin-top: 1rem;
 }
 
 .stars > label{
     color: #ccc;
     width: 30px;
-    height: 30px;
+    height: 50px;
     font-size: 2rem;
     margin-left: 5px;
     display: flex;
@@ -126,10 +150,10 @@ input[type="radio"] {
     content: "\2605";
 }
 .stars > label:hover, .stars > label:hover ~ label{
-    color: orange;
+    color: cornflowerblue;
 }
 .stars input:checked ~ label {
-    color: cornflowerblue;
+    color: salmon;
 }
 
 

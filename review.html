@@ -25,7 +25,7 @@
     <main>
         <form method="get" action="review.html">
             
-            <fieldset>
+            <fieldset class="box1">
                 <legend>Applicant information</legend>
 
 
@@ -49,21 +49,22 @@
 
             </fieldset>
 
-            <fieldset>
+            <fieldset class="box2">
                 
                 <label class="date">Date:<input type="date" name="completedate"> </label>
                 <div class="features">
-                <input type="checkbox" id="five" name="Design" value="star"> 
-                <label for="five">Design</label>
+                    <p class="featurestitle">Whitch features spoke out to you using are product? (select all that apply)</p>
+                    <input type="checkbox" id="five" name="Design" value="star"> 
+                    <label for="five">Design</label>
 
-                <input type="checkbox" id="four" name="durabillty" value="star" >
-                <label for="four">Durability</label>
+                    <input type="checkbox" id="four" name="durabillty" value="star" >
+                    <label for="four">Durability</label>
 
-                <input type="checkbox" id="three" name="ease of" value="star">
-                <label for="three">Ease of use</label>
+                    <input type="checkbox" id="three" name="ease of" value="star">
+                    <label for="three">Ease of use</label>
 
-                <input type="checkbox" id="two" name="performance" value="star" >
-                <label for="two" >Performance</label>
+                    <input type="checkbox" id="two" name="performance" value="star" >
+                    <label for="two" >Performance</label>
                 </div>
 
                 <label for="review">Written Review:</label>
@@ -73,7 +74,7 @@
 
 
 
-            <fieldset>
+            <fieldset class="box3">
                 <label> Your Name* <input type="text" name="username"></label>
                 <input type="submit" value="Enter Review">
             </fieldset>
