@@ -44,7 +44,7 @@ fieldset{
 select{
     display: block;
     width: 100%;
-    height: 40px;
+    height: auto;
     box-sizing: border-box;
     padding: 0.7rem 2rem 1rem 1rem;
     border: 1px solid black;
