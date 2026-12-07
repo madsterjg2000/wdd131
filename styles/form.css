@@ -88,11 +88,12 @@ select{
     width: 85%;
 }
 
-.features input [type="checkbox"]{
+.features input[type="checkbox"]{
     margin-right: 1rem;
     width: 2rem;
     height: 2rem;
     vertical-align: middle;
+    color: salmon;
 }
 
 .featurestitle{
