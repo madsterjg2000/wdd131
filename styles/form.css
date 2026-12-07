@@ -113,6 +113,10 @@ select{
     
 }
 
+label[for="review"]{
+    display: block;
+    font-size: 1.7rem;
+}
 
 textarea{
         display: block;
@@ -126,6 +130,7 @@ textarea{
     font-family: "Carter One", system-ui;
     font-weight: 400;
     font-style: normal;
+    font-size: 1.2rem;
 
 }
 
