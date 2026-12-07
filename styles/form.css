@@ -61,7 +61,7 @@ select{
 .date{
     display: block;
     width: 100%;
-    font-size: 1.8rem;
+    font-size: 1.3rem;
 }
 
 .date input{
@@ -109,7 +109,7 @@ select{
 .featurestitle{
     margin-top: 1rem;
     margin-bottom: 0rem;
-    font-size: 1.7rem;
+    font-size: 1.4rem;
     grid-column: 1 / -1;
     
 }
