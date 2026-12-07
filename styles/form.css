@@ -173,7 +173,7 @@ input[type="radio"] {
 .box3 input[type="submit"]{
     margin-top: 2rem;
     border: none;
-    background-image: linear-gradient(#fc7e7e,rgb(243, 180, 168) );
+    background-image: linear-gradient(#fc7e7e,rgb(255, 196, 184) );
     border-radius: 6px;
     padding: 0.8rem;
     width: 96%;
@@ -188,7 +188,7 @@ input[type="radio"] {
 
 
 footer {
-
+    background-image: linear-gradient(#fc7e7e,rgb(247, 126, 101) );
     background-color: salmon;
     color: white;
     padding: 6px;
