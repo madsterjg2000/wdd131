@@ -36,7 +36,9 @@ fieldset{
     margin: 2rem 0;
     border: 1px solid cornflowerblue;
     border-radius: 6px;
-    padding: 2rem 4%
+    padding: 2rem 4%;
+    overflow: hidden;
+    
 }
 
 
@@ -53,6 +55,11 @@ select{
     font-weight: 400;
     font-style: normal;
 
+}
+
+.date{
+    display: block;
+    width: 100%;
 }
 
 .date input{
