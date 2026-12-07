@@ -61,6 +61,7 @@ select{
 .date{
     display: block;
     width: 100%;
+    font-size: 1.8rem;
 }
 
 .date input{
