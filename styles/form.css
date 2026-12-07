@@ -80,12 +80,11 @@ select{
     grid-template-columns: auto 1fr;
     display: grid;
     align-items: center;
-
+    gap: 1rem;
 }
 
 .features label{
-    display: inline-block;
-    margin-bottom: 1rem;
+    margin-bottom: 0rem;
     width: 85%;
 }
 
@@ -94,7 +93,7 @@ select{
     width: 2rem;
     height: 2rem;
     vertical-align: middle;
-    color: salmon;
+    accent-color: salmon;
 }
 
 .featurestitle{
