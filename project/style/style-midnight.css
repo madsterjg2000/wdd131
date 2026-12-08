@@ -6,6 +6,14 @@ body{
     background-color: rgb(229, 242, 255);
     text-align: center;
     font-size: 18px;
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.main-logo{
+
 }
 
 
@@ -18,6 +26,9 @@ header{
 
 }
 
+main{
+    padding: 1rem;
+}
 
 
 footer {
@@ -25,4 +36,12 @@ footer {
     color: white;
     padding: 6px;
     text-align: center;
+}
+
+@media screen and (min-width: 500px){
+
+    body{
+        background-color: rgb(229, 242, 255);;
+    }
+    
 }
