@@ -131,6 +131,39 @@ main{
 
 
 
+.tag1 {
+    background-color: #81b7f3;
+    
+}
+.tag1 img{
+    background-image: linear-gradient(rgb(215, 238, 251),#4a3cb4);
+}
+
+
+
+
+
+.tag2{
+background-color: rgb(247 159 182);
+}
+.tag2 img{
+    background-image: linear-gradient(#febecf,#81b7f3);
+}
+
+
+
+
+.tag3 {
+background-color: #fcd772
+}
+
+.tag3 img {
+    background-image: linear-gradient(#fcd772,#4a3cb4)
+}
+
+
+
+
 footer {
     background-color: #4a3cb4;
     color: white;
