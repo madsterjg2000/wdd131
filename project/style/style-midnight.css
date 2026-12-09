@@ -11,11 +11,21 @@ body{
     font-style: normal;
 
 }
-
+p{
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-weight: 100px;
+    font-style: normal;
+    font-size: 21px;
+}
 .main-logo{
+    padding: 2rem;
 
 }
 
+.hero-homepage{
+    background-color: rgb(174, 114, 246);
+    font-size: 70px;
+}
 
 
 header{ 
@@ -26,8 +36,10 @@ header{
 
 }
 
+
 main{
     padding: 1rem;
+    gap: 7px;
 }
 
 
