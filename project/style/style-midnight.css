@@ -68,10 +68,9 @@ header{
 
 .main-menu{
     display: flex;
-    justify-content: center;
     gap: 10px;
     align-items: center;
-
+    flex-direction: column;
 
 }
 .main-menu h1{
@@ -85,7 +84,9 @@ header{
     gap: 7px;
     list-style: none;
     padding: 0;
-    
+    margin: 0;
+    justify-content: center;
+    gap: 28px;
 }
 
 .main-menu li{
