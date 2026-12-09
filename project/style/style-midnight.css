@@ -75,7 +75,7 @@ header{
 
 }
 .main-menu h1{
-    color: rgb(215, 238, 251);
+    color: #fcd772 ;
     margin: 0;
     font-size: 25px;
 }
@@ -100,7 +100,10 @@ header{
 }
 
 
+.main-menu a:hover{
+    color: #fcd772;
 
+}
 
 
 main{
