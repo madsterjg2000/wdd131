@@ -147,6 +147,7 @@ callAll.addEventListener("click", () => filterRecipes("all"));
 callRamen.addEventListener("click", () => filterRecipes("ramen"));
 callDessert.addEventListener("click", () => filterRecipes("dessert"));
 
-
+const savedCategory = localStorage.getItem("selectedCategory") || "all";
+filterRecipes(savedCategory);
 
 
