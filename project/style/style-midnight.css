@@ -208,7 +208,7 @@ footer {
 body.two{
     padding: 0;
     margin: 0;
-    background-image:linear-gradient(  #281b8a,#9ebefa);
+    background-image:linear-gradient(  #271153,rgb(119, 99, 248),#db9efa,#96d5f9);
     text-align: center;
     font-size: 18px;
     font-family: "Barriecito", system-ui;
@@ -222,7 +222,7 @@ body.two{
     width: 480px;
     height: 10px;
   
-    background-image:linear-gradient(  #fcd772, #c1a2ff);
+    background-image:linear-gradient(  #fcd772, #bf779d);
     border-radius: 10px;
     margin: 10px auto;
 }
@@ -235,6 +235,33 @@ body.two{
 
 }
 
+
+.main-logo-3 img{
+    width: 150px;
+    height: 140px;
+
+}
+
+body.three{
+    padding: 0;
+    margin: 0;
+    background-image:linear-gradient(  rgb(247 159 182), #fcd772 ,#9ebefa);
+    text-align: center;
+    font-size: 18px;
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.custom-line-3{
+    width: 480px;
+    height: 10px;
+  
+    background-image:linear-gradient(  #81b7f3,#fcd772);
+    border-radius: 10px;
+    margin: 10px auto;
+}
 
 
 @media screen and (min-width: 500px){
