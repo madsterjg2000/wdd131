@@ -229,7 +229,7 @@ body.two{
     width: 480px;
     height: 10px;
   
-    background-image:linear-gradient(  #fcd772, #bf779d);
+    background-image:linear-gradient(  #fcd772, #b39be3);
     border-radius: 10px;
     margin: 10px auto;
 }
@@ -243,6 +243,7 @@ body.two{
 }
 
 .filter-buttons{
+    
     display: flex;
     justify-content: center;
     margin: 25px;
@@ -251,10 +252,11 @@ body.two{
 .filter-buttons button{
     background-color: #96d5f9;
     color: #000000;
-    font-size: 20px;
+    font-size: 25px;
     font-family: "Barriecito", system-ui;
     font-weight: 400;
     font-style: normal;
+    
 
 }
 
@@ -262,6 +264,27 @@ body.two{
     color: rgb(247 159 182);
     background-color: rgb(223, 46, 82);
 }
+
+.recipe-boxes{
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #9ebefa;
+    padding: 20px;
+    flex-direction: column;
+    max-width: 500px;
+    gap: 20px;
+    margin: 20px auto;
+}
+
+.recipe-section{
+    background-color: #fcd772;
+    border: 2px solid #000000;
+    text-align: left;
+    border-radius: 15px;
+}
+
+
 
 .main-menu-3 li{
      display: inline-block;
