@@ -27,7 +27,7 @@ const recipes = [
     },
 
     {
-        name:"Tomato Ramen Noodle Soup",
+        name:"Tomato Ramen",
         category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions:[
@@ -134,7 +134,7 @@ function filterRecipes(category) {
         displayRecipes(recipes);
 
     } else {
-        const filtered = recipes.filter (recipe => recipe.category);
+        const filtered = recipes.filter (recipe => recipe.category === category);
         displayRecipes(filtered);
 
     }
