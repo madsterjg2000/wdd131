@@ -103,7 +103,26 @@ function displayRecipes(recipeList) {
     recipeList.forEach((recipe) => {
         const ingredientsHTML = recipe.ingredients.map(item => `<li>{item}</li>`).join("");
         const instructionsHTML = recipe.instructions.map(item => `<li>{step}</li>`).join("");
+
+
+
+        recipeBox.innerHTML +=
+        <article class="recipe-section">
+            <h3>${recipe.name}</h3>
+            <h4>Ingredient</h4>
+            <ul>${ingredientsHTML}</ul>
+            <h4>instructions</h4>
+            <ol>${instructionsHTML}</ol>
+        </article>
         
+        ;
+
+
+
+
     });
 
 }
+
+
+
