@@ -55,6 +55,21 @@ p{
     margin: 20px auto;
     border: 2px solid #000000 ;
 }
+.hero{
+    background-image: linear-gradient(#4a3cb4,#81b7fe);
+    font-size: 70px;
+    border-radius: 10%;
+    margin: 20px auto;
+    border: 2px solid #000000 ;
+}
+
+.hero-again{
+    background-image: linear-gradient( #9ebefa,#f9c597);
+    font-size: 60px;
+    border-radius: 5%;
+    margin: 30px auto;
+    border: 2px solid #477edd ;
+}
 
 
 header{ 
@@ -66,16 +81,21 @@ header{
     flex-direction: column;
 
 }
+.header-logo{
+    font-size: 40px;
+    color: rgb(215, 238, 251) ;
+    }
 
 .main-menu{
     display: flex;
     gap: 10px;
     align-items: center;
     flex-direction: column;
+    font-size: 40px;
 
 }
 .main-menu h1{
-    color: #fcd772 ;
+    color: rgb(215, 238, 251) ;
     margin: 0;
     font-size: 25px;
 }
@@ -243,6 +263,13 @@ body.two{
 
 }
 
+
+.main-logo-again img{
+    width: 150px;
+    height: 140px;
+
+}
+
 .filter-buttons{
     
     display: flex;
@@ -312,8 +339,21 @@ body.two{
 
 
 .main-logo-3 img{
+
     width: 150px;
-    height: 140px;
+    padding: 2rem;
+    object-fit: cover;
+    background-image: linear-gradient(#fd7c8f, rgb(247 159 182));
+    border-radius: 5%;
+    margin: 20px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    border: 1px solid #000000 ;
+
 
 }
 
@@ -333,7 +373,7 @@ body.three{
     width: 480px;
     height: 10px;
   
-    background-image:linear-gradient(  #81b7f3,#fcd772);
+    background-image:linear-gradient(  #8fc7fe,#f9c597);
     border-radius: 10px;
     margin: 10px auto;
 }
