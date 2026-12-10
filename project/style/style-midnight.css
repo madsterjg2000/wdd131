@@ -51,11 +51,11 @@ p{
 .hero-homepage{
     background-image: linear-gradient(#4a3cb4,#81b7fe);
     font-size: 70px;
-    border-radius: 10rem;
+    border-radius: 1rem;
     margin: 20px auto;
     border: 2px solid #000000 ;
 }
-.hero{
+.title-hero-two{
     background-image: linear-gradient(#4a3cb4,#81b7fe);
     font-size: 70px;
     border-radius: 1rem;
@@ -372,8 +372,8 @@ body.three{
 .custom-line-3{
     width: 480px;
     height: 10px;
-
-    background-image:linear-gradient(#f9c597,  #8fc7fe);
+    border: 2px solid #b0c8d8;
+    background-image:linear-gradient(#fcd772,  #8fc7fe);
     border-radius: 10px;
     margin: 10px auto;
 }
@@ -470,4 +470,19 @@ textarea{
     font-style: normal;
     font-size: 1.2rem;
 
+}
+
+.three-three{ 
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;}
+
+.add-p{
+    font-family: "Encode Sans Expanded", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+    text-align: center;
+    border: 2px solid#9ebefa;
+    background-image: linear-gradient( #fcd772,rgb(170, 215, 255)) ;
 }
