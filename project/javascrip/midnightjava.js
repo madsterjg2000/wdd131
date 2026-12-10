@@ -6,7 +6,7 @@ document.getElementById("lastModified").textContent = document.lastModified;
 const recipes = [
     {
         name:"5 Ingredient Pizza",
-        category:"all",
+        category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions: [
             "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
@@ -17,7 +17,7 @@ const recipes = [
 
     {
         name:"Tomato Ramen Noodle Soup",
-        category:"all",
+        category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions:[
             "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
@@ -28,7 +28,7 @@ const recipes = [
 
     {
         name:"Tomato Ramen Noodle Soup",
-        category:"all",
+        category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions:[
             "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
@@ -39,7 +39,7 @@ const recipes = [
 
     {
         name:"Tomato Ramen Noodle Soup",
-        category:"all",
+        category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions:[
             "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
@@ -103,7 +103,7 @@ function displayRecipes(recipeList) {
     
     recipeList.forEach((recipe) => {
         const ingredientsHTML = recipe.ingredients.map(item => `<li>${item}</li>`).join("");
-        const instructionsHTML = recipe.instructions.map(item => `<li>${step}</li>`).join("");
+        const instructionsHTML = recipe.instructions.map(step => `<li>${step}</li>`).join("");
 
 
 
@@ -134,7 +134,7 @@ function filterRecipes(category) {
         displayRecipes(recipes);
 
     } else {
-        const filtered= recipes.filter (recipe === category);
+        const filtered = recipes.filter (recipe => recipe.category);
         displayRecipes(filtered);
 
     }
