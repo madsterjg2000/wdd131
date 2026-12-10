@@ -437,5 +437,11 @@ textarea{
         background-color: rgb(229, 242, 255);;
     }
     
+    .recipe-boxes{
+        display: grid;
+        gap: 25px;
+        grid-template-columns: auto;
+        
+    }
     
 }
