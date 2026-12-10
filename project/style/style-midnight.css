@@ -51,7 +51,7 @@ p{
 .hero-homepage{
     background-image: linear-gradient(#4a3cb4,#81b7fe);
     font-size: 70px;
-    border-radius: 10%;
+    border-radius: 1rem;
     margin: 20px auto;
     border: 2px solid #000000 ;
 }
@@ -372,6 +372,7 @@ body.three{
 .custom-line-3{
     width: 480px;
     height: 10px;
+
     background-image:linear-gradient(#f9c597,  #8fc7fe);
     border-radius: 10px;
     margin: 10px auto;
