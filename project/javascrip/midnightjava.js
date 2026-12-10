@@ -5,10 +5,32 @@ document.getElementById("lastModified").textContent = document.lastModified;
 
 const recipes = [
     {
-        name:"5 Ingredient Pizza",
-        category:"dessert",
+        name:"Tomato Ramen Noodle Soup",
+        category:"ramen",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions: [
+            "Cook noodles (dont drain)", "Add tomato soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
+        ]
+
+
+    },
+
+    {
+        name:"Pizza Skewers",
+        category:"all",
+        ingredients: ["2 cups cherry tomatoes"," 8 sticks of string cheese cut in three","1 cup pitted kalamate olives","8 ounces pepperoni", "10 wooded skewers"],
+        instructions:[
+            "skewer and enjoy, mix and match or add tomato sause on the side"
+        ]
+
+
+    },
+
+    {
+        name:"Maple and brown sugar ramenmeal",
+        category:"dessert",
+        ingredients: ["1 package any flavor ramen noodles","1 tablespoon brown sugar", "1tablespoon syrup", "1 cup milk"],
+        instructions:[
             "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
         ]
 
@@ -16,7 +38,18 @@ const recipes = [
     },
 
     {
-        name:"Tomato Ramen Noodle Soup",
+        name:"Ham and turkey lettuce wraps",
+        category:"all",
+        ingredients: ["lunch ham, lunch turkey", "large lettuces leaves", "cheese of your choice"," Add ranch if you want"],
+        instructions:[
+            "cut ham ,turkey and cheese in half, line in large lettuces leaves verticle, roll all together and enjoy"
+        ]
+
+
+    },
+
+    {
+        name:"Creamy Grape Salad",
         category:"dessert",
         ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
         instructions:[
@@ -27,44 +60,11 @@ const recipes = [
     },
 
     {
-        name:"Tomato Ramen",
-        category:"dessert",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
-        instructions:[
-            "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
-        ]
-
-
-    },
-
-    {
-        name:"Tomato Ramen Noodle Soup",
-        category:"dessert",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
-        instructions:[
-            "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
-        ]
-
-
-    },
-
-    {
-        name:"Tomato Ramen Noodle Soup",
+        name:"Three Bean Ramen Salad",
         category:"ramen",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
+        ingredients: ["One package ramen noodles (any flavor)", "1/2 cup green beens ", "1/2 kidney beans "," 1/2 cup lima beans","1/4 cup italian dressing"],
         instructions:[
-            "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
-        ]
-
-
-    },
-
-    {
-        name:"Tomato Ramen Noodle Soup",
-        category:"ramen",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
-        instructions:[
-            "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
+            "Cook noodles (drain)", "Add beans", "Then add the dressing."
         ]
 
 
