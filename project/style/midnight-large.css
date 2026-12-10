@@ -15,6 +15,22 @@
         max-height: 10rem;
 
     }
+
+    .hero{
+        font-size: 70px;
+        border-radius: 1rem;
+        margin: 20px auto;
+        border: 2px solid #000000 ;
+        max-width: 900px;
+        }
+    .hero-again{
+        border-radius: 5rem;
+        text-align: center;
+        max-width: 900px;
+        padding: 1rem;
+        margin: 3rem auto;
+        max-height: 10rem;
+    }
     
     .main-p{
         text-align: center;
@@ -77,10 +93,10 @@
     }
 
     .title{
-        width: auto;
+
 
         text-align: center;
-        max-width: 800px;
+        max-width: 750px;
         padding: 1rem;
         
         box-sizing: border-box;
@@ -119,6 +135,7 @@
     .header-logo{
         font-size: 40px;
         color: rgb(215, 238, 251) ;
+        border-radius: 1rem;
     }
 
 }

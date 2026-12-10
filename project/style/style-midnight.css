@@ -51,14 +51,14 @@ p{
 .hero-homepage{
     background-image: linear-gradient(#4a3cb4,#81b7fe);
     font-size: 70px;
-    border-radius: 1rem;
+    border-radius: 10rem;
     margin: 20px auto;
     border: 2px solid #000000 ;
 }
 .hero{
     background-image: linear-gradient(#4a3cb4,#81b7fe);
     font-size: 70px;
-    border-radius: 10%;
+    border-radius: 1rem;
     margin: 20px auto;
     border: 2px solid #000000 ;
 }
