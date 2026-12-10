@@ -96,6 +96,7 @@ const recipes = [
 const recipeBox = document.querySelector("recipe-box");
 const callAll = document.querySelector("call-all");
 const callRamen = document.querySelector("call-ramen");
+const callDessert = document.querySelector("call-dessert");
 
 function displayRecipes(recipeList) {
     recipeContainer.innerHTML = "";
@@ -142,4 +143,10 @@ function filterRecipes(category) {
 }
 
 
-callAll.addEventListener("")
+callAll.addEventListener("click", () => filterRecipes("all"));
+callRamen.addEventListener("click", () => filterRecipes("ramen"));
+callDessert.addEventListener("click", () => filterRecipes("dessert"));
+
+
+
+
