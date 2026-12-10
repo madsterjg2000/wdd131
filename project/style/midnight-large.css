@@ -12,9 +12,30 @@
         max-width: 1500px;
 
     }
-    
+    .main-header{
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        justify-content: space-between;
 
 
+    }
+    .main-menu{
+        font-size: 26px;
+        gap: 1rem;
+        align-items: center;
+        flex-direction: row;
 
+    }
+
+    .main-menu ul{
+
+        margin: 0;
+    }
+
+    .header-logo{
+        font-size: 40px;
+        color: #c899fa ;
+    }
 
 }

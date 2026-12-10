@@ -62,7 +62,8 @@ header{
     color: white;
     padding: 15px;
     text-align: center;
-    
+    display: flex;
+    flex-direction: column;
 
 }
 
