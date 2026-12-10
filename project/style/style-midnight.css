@@ -242,7 +242,26 @@ body.two{
 
 }
 
+.filter-buttons{
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+    gap: 15px;
+}
+.filter-buttons button{
+    background-color: #96d5f9;
+    color: #000000;
+    font-size: 20px;
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
 
+}
+
+.filter-buttons button:hover{
+    color: rgb(247 159 182);
+    background-color: rgb(223, 46, 82);
+}
 
 .main-menu-3 li{
      display: inline-block;
