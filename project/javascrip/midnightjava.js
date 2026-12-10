@@ -91,7 +91,19 @@ const recipes = [
 
 
     }
+];
 
+const recipeBox = document.querySelector("recipe-box");
+const callAll = document.querySelector("call-all");
+const callRamen = document.querySelector("call-ramen");
 
+function displayRecipes(recipeList) {
+    recipeContainer.innerHTML = "";
+    
+    recipeList.forEach((recipe) => {
+        const ingredientsHTML = recipe.ingredients.map(item => `<li>{item}</li>`).join("");
+        const instructionsHTML = recipe.instructions.map(item => `<li>{step}</li>`).join("");
+        
+    });
 
-]
+}

@@ -200,8 +200,15 @@ footer {
     color: white;
     padding: 6px;
     text-align: center;
+    
 }
+footer p {
+    font-size: 25px;
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
 
+}
 
 
 
@@ -236,6 +243,30 @@ body.two{
 }
 
 
+
+.main-menu-3 li{
+     display: inline-block;
+    font-size: 18px;
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+
+.main-menu-3 a{
+    color: rgb(215, 238, 251);
+    text-decoration: none;
+    font-size: 25px;
+}
+
+
+.main-menu-3 a:hover{
+    color: #fcd772;
+
+}
+
+
 .main-logo-3 img{
     width: 150px;
     height: 140px;
@@ -263,11 +294,105 @@ body.three{
     margin: 10px auto;
 }
 
+.four{
+    background-image: linear-gradient(#fcd772, #4a3cb4);
+}
+
+
+
+
+fieldset{
+    margin: 2rem 0;
+    border: 1px solid cornflowerblue;
+    border-radius: 6px;
+    padding: 2rem 4%;
+    overflow: hidden;
+    min-width: 0;
+    
+}
+
+
+.date{
+    display: block;
+    width: 100%;
+    font-size: 1.3rem;
+}
+
+.date input{
+    display: block;
+    width: 100%;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 0.7rem 0.75rem;
+    border: 1px solid black;
+    border-radius: 3px;
+    min-width: 0;
+
+    margin-top: 0rem;
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+
+    appearance: none;
+}
+
+
+.features{
+    border: #ccc;
+    grid-template-columns: auto 1fr;
+    display: grid;
+    align-items: center;
+    gap: 1rem;
+}
+
+.features label{
+    margin-bottom: 0rem;
+    width: 85%;
+}
+
+.features input[type="checkbox"]{
+    margin-right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    vertical-align: middle;
+    accent-color: salmon;
+}
+
+.featurestitle{
+    margin-top: 1rem;
+    margin-bottom: 0rem;
+    font-size: 1.4rem;
+    grid-column: 1 / -1;
+    
+}
+
+label[for="review"]{
+    display: block;
+    font-size: 1.5rem;
+}
+
+textarea{
+        display: block;
+    width: 100%;
+    height: 300px;
+    box-sizing: border-box;
+    padding: 0.7rem 2rem 1rem 1rem;
+    border: 1px solid black;
+    border-radius: 3px;
+
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+
+}
 
 @media screen and (min-width: 500px){
 
     body.one{
         background-color: rgb(229, 242, 255);;
     }
+    
     
 }

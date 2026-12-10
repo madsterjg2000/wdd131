@@ -20,18 +20,18 @@
 </head>
 
 
-<body>
-    <header class="main-header">
-        <div class="main-logo">
-            <img src="moonlogo.png" alt="logo">
+<body class="four">
+    <header class="main-header-3">
+        <div class="main-logo-3">
+            <img src="imagestwo/starlady.png" alt="logo">
         </div>
 
-        <nav class="main-menu">
+        <nav class="main-menu-3">
             <ul>
                 <li><a href="midnightmuch.html">Home</a></li>
                 <li><a href="midnight.html">Munchies</a></li>
-                <li><a href="holliday.html">Holiday Munch.</a></li>
-                <li><a href="lavander.html">Contact Us</a></li>
+                <li><a href="holliday.html">Advanced</a></li>
+                <li><a href="lavander.html">Submit recipe</a></li>
             </ul>
         </nav>
 
@@ -39,8 +39,40 @@
     </header>
         
     <main>
+        <form action="user">
 
 
+            <fieldset class="user-box">
+
+                <label> Your Name* <input type="text" name="username"></label>
+
+
+                <legend> Write your Recipes</legend>
+                
+                <label class="date"> Date:<input type="date" name="completedate"> </label>
+                <div class="features">
+                    <p class="featurestitle">Are there any allergies:</p>
+                    <input type="checkbox" id="milk" name="Design" value="food"> 
+                    <label for="milk">Dairy</label>
+
+                    <input type="checkbox" id="egg" name="durabillty" value="food" >
+                    <label for="egg">Eggs</label>
+
+                    <input type="checkbox" id="fish" name="ease of" value="food">
+                    <label for="fish">Fish</label>
+
+                    <input type="checkbox" id="nut" name="performance" value="food" >
+                    <label for="nut" >Nuts</label>
+
+                    <label for="review">Written Review:</label>
+                    <textarea id="review" name="review" rows="5" cols="40" placeholder="Write a review"></textarea>
+
+
+
+                    <input type="submit" value="Enter Review">
+                </div>
+
+            </fieldset>
 
 
 
