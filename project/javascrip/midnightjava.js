@@ -93,21 +93,21 @@ const recipes = [
     }
 ];
 
-const recipeBox = document.querySelector("recipe-box");
-const callAll = document.querySelector("call-all");
-const callRamen = document.querySelector("call-ramen");
-const callDessert = document.querySelector("call-dessert");
+const recipeBox = document.querySelector("#recipe-box");
+const callAll = document.querySelector("#call-all");
+const callRamen = document.querySelector("#call-ramen");
+const callDessert = document.querySelector("#call-dessert");
 
 function displayRecipes(recipeList) {
-    recipeContainer.innerHTML = "";
+    recipeBox.innerHTML = "";
     
     recipeList.forEach((recipe) => {
-        const ingredientsHTML = recipe.ingredients.map(item => `<li>{item}</li>`).join("");
-        const instructionsHTML = recipe.instructions.map(item => `<li>{step}</li>`).join("");
+        const ingredientsHTML = recipe.ingredients.map(item => `<li>${item}</li>`).join("");
+        const instructionsHTML = recipe.instructions.map(item => `<li>${step}</li>`).join("");
 
 
 
-        recipeBox.innerHTML +=
+        recipeBox.innerHTML += `
         <article class="recipe-section">
             <h3>${recipe.name}</h3>
             <h4>Ingredient</h4>
@@ -116,7 +116,7 @@ function displayRecipes(recipeList) {
             <ol>${instructionsHTML}</ol>
         </article>
         
-        ;
+        `;
 
 
 
@@ -131,10 +131,10 @@ function filterRecipes(category) {
     localStorage.setItem("selectedCategory", category);
 
     if(category === "all") {
-        showRecipes(recipes);
+        displayRecipes(recipes);
 
     } else {
-        const filtered= recipes.filter (recipe.category === category);
+        const filtered= recipes.filter (recipe === category);
         displayRecipes(filtered);
 
     }
