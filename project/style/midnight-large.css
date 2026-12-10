@@ -149,7 +149,7 @@
 }
 .slow,.savory{
         display: flex;
-        grid-template-columns: repeat(2/1fr);
+        grid-template-columns: repeat(2,1fr);
         max-width: 800rem;
         align-items: center;
         padding: 1rem;
@@ -157,5 +157,13 @@
         gap: 2rem;
 }
 
+.add-p{
+        
+        max-width: 80rem;
+        margin: 1.5rem auto;
+        padding: 1rem;
+        box-sizing: border-box;
+        gap: 2rem;
+}
 
 }

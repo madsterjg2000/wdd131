@@ -497,8 +497,12 @@ textarea{
 }
 .slow,.savory{
     display: flex;
-    gap: 4rem auto;
+    gap: 4rem;
     flex-direction: column;
     margin: 4rem auto;
 }
 
+
+.user-box{
+    background-color: rgb(170, 215, 255);
+}
