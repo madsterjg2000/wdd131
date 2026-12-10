@@ -122,7 +122,24 @@ function displayRecipes(recipeList) {
 
     });
 
+
+
+}
+
+function filterRecipes(category) {
+    localStorage.setItem("selectedCategory", category);
+
+    if(category === "all") {
+        showRecipes(recipes);
+
+    } else {
+        const filtered= recipes.filter (recipe.category === category);
+        displayRecipes(filtered);
+
+    }
+
+
 }
 
 
-
+callAll.addEventListener("")
