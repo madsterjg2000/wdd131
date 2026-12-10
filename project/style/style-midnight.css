@@ -266,6 +266,7 @@ body.two{
 }
 
 .recipe-boxes{
+    display: flex;
     font-family: "Encode Sans Expanded", sans-serif;
     font-weight: 400;
     font-style: normal;
