@@ -139,4 +139,23 @@
         border-radius: 1rem;
     }
 
+
+.pizza{
+      margin-bottom: 0;
+      width: auto;
+      min-width: 0;
+      width: 50%;
+
+}
+.slow,.savory{
+        display: flex;
+        grid-template-columns: repeat(2/1fr);
+        max-width: 800rem;
+        align-items: center;
+        padding: 1rem;
+        box-sizing: border-box;
+        gap: 2rem;
+}
+
+
 }
