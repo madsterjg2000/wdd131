@@ -42,7 +42,7 @@ const recipes = [
         category:"all",
         ingredients: ["lunch ham, lunch turkey", "large lettuces leaves", "cheese of your choice"," Add ranch if you want"],
         instructions:[
-            "cut ham ,turkey and cheese in half, line in large lettuces leaves verticle, roll all together and enjoy"
+            "Cut ham ,turkey and cheese in half, line in large lettuces leaves verticle, roll all together and enjoy"
         ]
 
 
@@ -71,11 +71,11 @@ const recipes = [
     },
 
     {
-        name:"Tomato Ramen Noodle Soup",
+        name:"Creamy Mushrooms with chicken",
         category:"ramen",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
+        ingredients: ["1 can of Tomato soup","One package ramen noodles (any flavor)", "1 can Cream of Mushroom Soup","1 3-ounce Can Chicken "],
         instructions:[
-            "Cook noodles (dont drain)", "Add soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
+            "Cook noodles (and drain)", "Heat soup concentrate (no flavor packet) and chicken over medium heat for 5 minutes.", " Enjoy"
         ]
 
 
