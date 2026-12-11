@@ -47,30 +47,30 @@
             <fieldset class="user-box">
 
                 <legend>Fill out form:</legend>
-                <label> Your Name* <input type="text" name="username"></label>
+                <label> Your Name* <input type="text" name="username" required></label>
 
                 
                 <label class="date"> Date:<input type="date" name="completedate"> </label>
                 <div class="features">
                     <p class="featurestitle">Are there any allergies:</p>
-                    <input type="checkbox" id="milk" name="Design" value="food"> 
+                    <input type="checkbox" id="milk" name="aller" value="dairy"> 
                     <label for="milk">Dairy</label>
 
-                    <input type="checkbox" id="egg" name="durabillty" value="food" >
+                    <input type="checkbox" id="egg" name="aller" value="eggs" >
                     <label for="egg">Eggs</label>
 
-                    <input type="checkbox" id="fish" name="ease of" value="food">
+                    <input type="checkbox" id="fish" name="aller" value="fish">
                     <label for="fish">Fish</label>
 
-                    <input type="checkbox" id="nut" name="performance" value="food" >
+                    <input type="checkbox" id="nut" name="aller" value="nuts" >
                     <label for="nut" >Nuts</label>
 
                     <label for="review">Written Review:</label>
-                    <textarea id="review" name="review" rows="5" cols="40" placeholder="Write a review"></textarea>
+                    <textarea id="review" name="review" rows="5" cols="40" placeholder="Write a review" required></textarea>
 
 
 
-                    <input type="submit" value="Enter Review">
+                    <input type="submit" value="Enter recipe">
                 </div>
 
             </fieldset>
