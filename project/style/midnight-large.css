@@ -166,4 +166,10 @@
         gap: 2rem;
 }
 
+form{
+    max-width: 550px;
+    margin: 2rem auto;
+}
+
+
 }

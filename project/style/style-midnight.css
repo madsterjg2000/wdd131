@@ -506,7 +506,8 @@ textarea{
 .form{
     max-width: 550px;
     margin: 2rem;
-    padding: 1rem;
+    padding: 1rem auto;
+    width: 90%;
 }
 
 .user-box{
