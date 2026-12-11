@@ -486,6 +486,7 @@ textarea{
     text-align: center;
     border: 2px solid#9ebefa;
     background-image: linear-gradient( #fcd772,rgb(170, 215, 255)) ;
+    padding: 1rem;
 }
 
 .pizza{
