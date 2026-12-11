@@ -562,7 +562,7 @@ input[type="submit"]
     grid-column: 1/-1;
     width: 100%;
     padding: 1rem;
-    margin-top: 0.75;
+    margin-top: 0.75px;
     font-family: "Barriecito", system-ui;
     font-weight: 400;
     font-style: normal;
