@@ -502,7 +502,19 @@ textarea{
     margin: 4rem auto;
 }
 
+.form{
+    max-width: 550px;
+    margin: 2rem;
+    padding: 1rem;
+}
 
 .user-box{
     background-color: rgb(170, 215, 255);
+    border: 0.5rem solid black;
+    border-radius: 6px;
+
+}
+
+.user-box input [type = "submit"]{
+    width: 100%;
 }
