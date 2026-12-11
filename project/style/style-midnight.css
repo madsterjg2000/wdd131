@@ -527,7 +527,9 @@ label[for="review"]{
     justify-self: center;
     
 }
-
+legend{
+    font-size: 4rem;
+}
 #review{
     grid-column: 1/-1;
     width: 100%;
