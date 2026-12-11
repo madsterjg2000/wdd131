@@ -571,5 +571,9 @@ input[type="submit"]
     color: #000000;
     border: 2px solid black;
 }
-
-
+footer{
+    color: #dcf3ff;
+}
+footer a{
+    color: #dcf3ff;
+}
