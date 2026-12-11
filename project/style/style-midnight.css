@@ -506,7 +506,7 @@ textarea{
 .form{
     max-width: 550px;
     margin: 2rem;
-    padding: 1rem auto;
+    padding: 1rem;
     width: 90%;
 }
 
@@ -569,7 +569,7 @@ input[type="submit"]
     font-size: 1.5rem;
     background-color: rgb(247 159 182);
     color: #000000;
-    border-color: 5rem solid black;
+    border: 2px solid black;
 }
 
 
