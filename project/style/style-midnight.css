@@ -373,7 +373,7 @@ body.three{
 
 .custom-line-3{
     width: 480px;
-    height: 80px ;
+    height: 8px;
     border: 2px solid #477edd;
     background-image:linear-gradient(#fcd772,  #8fc7fe);
     border-radius: 10px;
