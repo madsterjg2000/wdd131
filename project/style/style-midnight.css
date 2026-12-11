@@ -367,16 +367,20 @@ body.three{
     font-family: "Barriecito", system-ui;
     font-weight: 400;
     font-style: normal;
+    box-sizing: border-box;
 }
 
 
 .custom-line-3{
     width: 480px;
-    height: 10px;
+    height: 80px auto;
     border: 2px solid #477edd;
     background-image:linear-gradient(#fcd772,  #8fc7fe);
     border-radius: 10px;
     margin: 10px auto;
+    padding: 0.2rem;
+    box-sizing: border-box;
+    
 }
 
 .four{
