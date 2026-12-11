@@ -30,7 +30,10 @@ p{
     font-size: 34px;
     color:#000000;
 }
-
+img{
+    max-width: 100%;
+    height: auto;
+}
 .main-logo{
     width: 250px;
     padding: 2rem;
