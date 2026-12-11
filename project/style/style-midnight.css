@@ -132,6 +132,7 @@ header{
 main{
     padding: 1rem;
     gap: 7px;
+    max-width: 100%;
 }
 .main-p-two{
     color: #000000;
