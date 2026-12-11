@@ -372,7 +372,7 @@ body.three{
 .custom-line-3{
     width: 480px;
     height: 10px;
-    border: 2px solid #b0c8d8;
+    border: 2px solid #477edd;
     background-image:linear-gradient(#fcd772,  #8fc7fe);
     border-radius: 10px;
     margin: 10px auto;
@@ -491,7 +491,7 @@ textarea{
 .pizza{
     background-image: linear-gradient(#8fc7fe,#fdcbff ) ;
     list-style-position: inside;
-    border: 0.5rem solid rgb(254, 154, 184);
+    border: 0.4rem solid black;
     padding: 1rem;
     box-sizing: border-box;
 
