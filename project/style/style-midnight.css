@@ -520,7 +520,17 @@ textarea{
     gap: 1rem;
     font-weight: bold;
 }
+label[for="review"]{
+    grid-column: 1/-1;
+    text-align: center;
+    
+}
 
+#review{
+    grid-column: 1/-1;
+    width: 100%;
+    box-sizing: border-box;
+}
 .checkbox-row{
     display: flex;
 
@@ -531,6 +541,7 @@ textarea{
 
 input[type="submit"]
 {
+    grid-column: 1/-1;
     width: 100%;
     padding: 1rem;
     margin-top: 0.75;
@@ -540,7 +551,7 @@ input[type="submit"]
     font-size: 1.5rem;
     background-color: rgb(247 159 182);
     color: #000000;
-
+    border-color: 5rem solid black;
 }
 
 
