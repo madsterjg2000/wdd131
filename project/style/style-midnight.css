@@ -440,7 +440,8 @@ fieldset{
     width: 2rem;
     height: 2rem;
     vertical-align: middle;
-    accent-color: salmon;
+    accent-color: rgb(247 159 182);
+    
 }
 
 .featurestitle{
@@ -520,6 +521,13 @@ textarea{
     gap: 1rem;
     font-weight: bold;
 }
+
+input[name=username]{
+    height: 60px;
+    box-sizing: border-box;
+    border: 1px solid #000000;
+}
+
 label[for="review"]{
     grid-column: 1/-1;
     text-align: center;
