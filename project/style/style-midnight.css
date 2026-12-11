@@ -380,7 +380,7 @@ body.three{
     margin: 10px auto;
     padding: 0.2rem;
     box-sizing: border-box;
-    
+    max-width: 90%;
 }
 
 .four{
