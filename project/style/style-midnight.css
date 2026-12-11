@@ -572,8 +572,8 @@ input[type="submit"]
     border: 2px solid black;
 }
 footer{
-    color: #dcf3ff;
+    color: rgb(215, 238, 251);
 }
 footer a{
-    color: #dcf3ff;
+    color: rgb(215, 238, 251);
 }
