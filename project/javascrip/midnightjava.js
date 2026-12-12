@@ -7,7 +7,7 @@ const recipes = [
     {
         name:"Tomato Ramen Noodle Soup",
         category:"ramen",
-        ingredients: ["1 can of tomato soup","One package ramen noodles (any flavor)"],
+        ingredients: ["1 Can of tomato soup","One package ramen noodles (any flavor)"],
         instructions: [
             "Cook noodles (dont drain)", "Add tomato soup concentrate (no flavor packet)", "Then let it simmer for 5 minutes and enjoy"
         ]
